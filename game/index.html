@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>FIREFLY GROVE — a moonlit forest pinball</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04160f; }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+  #game { display: block; width: min(960px, 100vw); height: auto; }
+  #status { color: #c9c2a4; font: 13px system-ui, sans-serif; padding: 8px 12px; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="1280"></canvas>
+<div id="status" role="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
